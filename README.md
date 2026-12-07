@@ -16,8 +16,15 @@ An addon for World of Warcraft Forever that helps you find a player who can craf
 1. Download **ForgePact-Forever.zip** from the [Releases](../../releases) page.
 2. Extract it into `World of Warcraft\_forever_\Interface\AddOns\`.
    You should end up with `...\Interface\AddOns\ForgePact\ForgePact.toc`. Do not rename the `ForgePact` folder, or the game will not load it.
-3. If you used an earlier test version, delete the old `Interface\AddOns\Wowmazon` folder. Your saved profile and orders are kept.
-4. Start the game, or type `/reload` if it is already running. In the addon list it appears as **ForgePact - Forever**.
+3. Start the game, or type `/reload` if it is already running. In the addon list it appears as **ForgePact - Forever**.
+
+### Coming from the old "Wowmazon" test version
+
+The game stores saved data under the addon's folder name, so ForgePact starts empty unless you copy the old files. With the game **closed**:
+
+1. In `World of Warcraft\_forever_\WTF\Account\<ACCOUNT>\SavedVariables\`, copy `Wowmazon.lua` to `ForgePact.lua`.
+2. For each character, in `WTF\Account\<ACCOUNT>\<Realm>\<Character>\SavedVariables\`, copy `Wowmazon.lua` to `ForgePact.lua`.
+3. Delete the old `Interface\AddOns\Wowmazon` folder.
 
 ## Use
 
@@ -38,7 +45,8 @@ Addon per World of Warcraft Forever: trova un giocatore che sa creare un oggetto
 
 1. Scarica **ForgePact-Forever.zip** da [Releases](../../releases).
 2. Estrailo in `World of Warcraft\_forever_\Interface\AddOns\`: deve risultare `...\AddOns\ForgePact\ForgePact.toc`. Non rinominare la cartella.
-3. Se avevi una versione di prova precedente, cancella la vecchia cartella `Interface\AddOns\Wowmazon` (profilo e ordini salvati restano).
-4. In gioco scrivi `/forgepact` (o `/wzm`), oppure usa il pulsante con l'incudine sulla minimappa.
+3. In gioco scrivi `/forgepact` (o `/wzm`), oppure usa il pulsante con l'incudine sulla minimappa.
+
+**Se avevi la vecchia versione di prova "Wowmazon":** a gioco chiuso, in `WTF\Account\<ACCOUNT>\SavedVariables\` e in ogni `WTF\Account\<ACCOUNT>\<Reame>\<Personaggio>\SavedVariables\` copia `Wowmazon.lua` come `ForgePact.lua`, poi cancella la cartella `Interface\AddOns\Wowmazon`. Altrimenti ForgePact parte senza profilo e ordini salvati.
 
 È una versione di prova: molte funzioni non sono ancora state provate in gioco. Il controllo del pagamento confronta solo le cifre: non è un'assicurazione né una garanzia.
