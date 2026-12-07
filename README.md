@@ -15,12 +15,13 @@ An addon for World of Warcraft Forever that helps you find a player who can craf
 
 1. Download **ForgePact-Forever.zip** from the [Releases](../../releases) page.
 2. Extract it into `World of Warcraft\_forever_\Interface\AddOns\`.
-   You should end up with `...\Interface\AddOns\Wowmazon\Wowmazon.toc`. The addon folder is still called `Wowmazon`: do not rename it, or the game will not load it.
-3. Start the game, or type `/reload` if it is already running.
+   You should end up with `...\Interface\AddOns\ForgePact\ForgePact.toc`. Do not rename the `ForgePact` folder, or the game will not load it.
+3. If you used an earlier test version, delete the old `Interface\AddOns\Wowmazon` folder. Your saved profile and orders are kept.
+4. Start the game, or type `/reload` if it is already running. In the addon list it appears as **ForgePact - Forever**.
 
 ## Use
 
-- `/wzm` opens the window. You can also use the minimap button.
+- `/forgepact` (or the short `/wzm`) opens the window. You can also use the anvil button on the minimap.
 - `/wzm guide` opens a short guide.
 - `/wzm help` lists all commands.
 - To publish your recipes, open your profession window once, then go to **My Profile** in the addon.
@@ -34,5 +35,10 @@ An addon for World of Warcraft Forever that helps you find a player who can craf
 ## Italiano
 
 Addon per World of Warcraft Forever: trova un giocatore che sa creare un oggetto e organizza l'ordine con lui.
-Scarica **ForgePact-Forever.zip** da [Releases](../../releases), estrailo in `Interface\AddOns` (la cartella resta `Wowmazon`), poi in gioco scrivi `/wzm`.
-È una versione di prova: molte funzioni non sono ancora state provate in gioco.
+
+1. Scarica **ForgePact-Forever.zip** da [Releases](../../releases).
+2. Estrailo in `World of Warcraft\_forever_\Interface\AddOns\`: deve risultare `...\AddOns\ForgePact\ForgePact.toc`. Non rinominare la cartella.
+3. Se avevi una versione di prova precedente, cancella la vecchia cartella `Interface\AddOns\Wowmazon` (profilo e ordini salvati restano).
+4. In gioco scrivi `/forgepact` (o `/wzm`), oppure usa il pulsante con l'incudine sulla minimappa.
+
+È una versione di prova: molte funzioni non sono ancora state provate in gioco. Il controllo del pagamento confronta solo le cifre: non è un'assicurazione né una garanzia.
